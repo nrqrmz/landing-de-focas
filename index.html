@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Fotografía · 17, 18 y 19 de Junio</title>
+  <meta name="description" content="Curso intensivo de fotografía los días 17, 18 y 19 de junio. Aprende composición, luz natural, retrato y edición con un fotógrafo profesional." />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-mark">◉</span>
+        <span class="logo-text">Lumen<strong>Studio</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#curso">El curso</a>
+        <a href="#galeria">Galería</a>
+        <a href="#temario">Temario</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">
+          <span class="theme-icon sun" aria-hidden="true">☀</span>
+          <span class="theme-icon moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="#contacto" class="btn btn-primary btn-sm">Inscribirme</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <span class="eyebrow">17 · 18 · 19 de Junio</span>
+      <h1 class="hero-title">
+        Aprende a ver con <em>luz</em>.<br />
+        Aprende a contar con <em>fotos</em>.
+      </h1>
+      <p class="hero-sub">
+        Tres días intensivos de fotografía con prácticas reales en exteriores,
+        sesiones de retrato y edición profesional. Cupo limitado a 12 personas.
+      </p>
+      <div class="hero-cta">
+        <a href="#contacto" class="btn btn-primary">Reservar mi lugar</a>
+        <a href="#curso" class="btn btn-ghost">Conocer el programa →</a>
+      </div>
+      <ul class="hero-meta">
+        <li><strong>3 días</strong><span>16h de práctica</span></li>
+        <li><strong>12 cupos</strong><span>Grupo reducido</span></li>
+        <li><strong>Certificado</strong><span>Al finalizar</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT / COURSE -->
+  <section id="curso" class="section">
+    <div class="container two-col">
+      <div>
+        <span class="eyebrow">Sobre el curso</span>
+        <h2>Un fin de semana para transformar tu mirada</h2>
+        <p class="lead">
+          Diseñado para principiantes con cámara (DSLR, mirrorless o incluso móvil)
+          y aficionados que quieren dar el salto a un nivel profesional.
+        </p>
+        <p>
+          Trabajaremos la luz natural, composición, dirección de retrato y un flujo
+          de edición real en Lightroom. Saldrás con un mini portafolio listo para
+          mostrar.
+        </p>
+        <div class="course-dates">
+          <div class="date-card">
+            <span class="date-num">17</span>
+            <span class="date-label">Junio · Viernes</span>
+            <p>Fundamentos, luz y composición</p>
+          </div>
+          <div class="date-card">
+            <span class="date-num">18</span>
+            <span class="date-label">Junio · Sábado</span>
+            <p>Salida fotográfica y retrato</p>
+          </div>
+          <div class="date-card">
+            <span class="date-num">19</span>
+            <span class="date-label">Junio · Domingo</span>
+            <p>Revelado, edición y portafolio</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=80"
+          alt="Fotógrafo trabajando con cámara analógica"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- CAROUSEL / GALERÍA -->
+  <section id="galeria" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Galería</span>
+        <h2>Inspiración de nuestros alumnos</h2>
+        <p>Fotografías tomadas en ediciones anteriores del curso.</p>
+      </div>
+
+      <div class="carousel" aria-roledescription="carousel" aria-label="Galería de fotografías">
+        <div class="carousel-track" id="carouselTrack">
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1500051638674-ff996a0ec29e?auto=format&fit=crop&w=1400&q=80" alt="Retrato en blanco y negro" loading="lazy" />
+            <figcaption>Retrato · luz natural</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1400&q=80" alt="Paisaje de montañas al amanecer" loading="lazy" />
+            <figcaption>Paisaje · hora dorada</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1519183071298-a2962feb14f4?auto=format&fit=crop&w=1400&q=80" alt="Fotografía callejera nocturna" loading="lazy" />
+            <figcaption>Street · luces de ciudad</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1400&q=80" alt="Cámara antigua sobre una mesa" loading="lazy" />
+            <figcaption>Still life · objeto y textura</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=1400&q=80" alt="Retrato femenino con luz cálida" loading="lazy" />
+            <figcaption>Retrato · contraluz</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=1400&q=80" alt="Ojo humano en primer plano" loading="lazy" />
+            <figcaption>Macro · detalle</figcaption>
+          </figure>
+        </div>
+
+        <button class="carousel-btn prev" id="prevBtn" aria-label="Foto anterior">‹</button>
+        <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente foto">›</button>
+
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Selector de foto"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMARIO -->
+  <section id="temario" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Temario</span>
+        <h2>Lo que vas a aprender</h2>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <div class="feature-icon">📷</div>
+          <h3>Manejo de cámara</h3>
+          <p>Exposición, apertura, ISO y velocidad. Domina tu cámara en modo manual.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">✨</div>
+          <h3>Luz y composición</h3>
+          <p>Regla de tercios, líneas guía, color y dirección de la luz natural.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">👤</div>
+          <h3>Retrato</h3>
+          <p>Cómo dirigir a tu modelo, encuadres favorecedores y conexión emocional.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">🌄</div>
+          <h3>Salida en exteriores</h3>
+          <p>Práctica real en locación con asesoría personalizada del instructor.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">🎞</div>
+          <h3>Edición en Lightroom</h3>
+          <p>Flujo de revelado profesional, color grading y presets propios.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">📁</div>
+          <h3>Mini portafolio</h3>
+          <p>Selección, edición y entrega de 10 fotos finales listas para publicar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section section-alt">
+    <div class="container two-col contact-grid">
+      <div>
+        <span class="eyebrow">Inscripciones</span>
+        <h2>Reserva tu lugar</h2>
+        <p class="lead">
+          Solo 12 cupos. Escríbenos y te enviamos el temario completo y formas de pago.
+        </p>
+        <ul class="contact-info">
+          <li><strong>Cuándo:</strong> 17, 18 y 19 de junio</li>
+          <li><strong>Dónde:</strong> Estudio LumenStudio · Centro</li>
+          <li><strong>Inversión:</strong> $4,800 MXN (incluye material)</li>
+          <li><strong>Email:</strong> hola@lumenstudio.mx</li>
+        </ul>
+      </div>
+
+      <form id="contactForm" class="form" novalidate>
+        <div class="field">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" required placeholder="Tu nombre" />
+        </div>
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+        </div>
+        <div class="field">
+          <label for="phone">Teléfono (opcional)</label>
+          <input type="tel" id="phone" name="phone" placeholder="55 1234 5678" />
+        </div>
+        <div class="field">
+          <label for="level">Nivel actual</label>
+          <select id="level" name="level">
+            <option value="principiante">Principiante</option>
+            <option value="intermedio">Intermedio</option>
+            <option value="avanzado">Avanzado</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="message">Cuéntanos qué esperas del curso</label>
+          <textarea id="message" name="message" rows="4" placeholder="Me gustaría aprender..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar inscripción</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> LumenStudio · Curso de Fotografía</p>
+      <p class="muted">Hecho con luz natural y café.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
